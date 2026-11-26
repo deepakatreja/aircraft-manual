@@ -1,0 +1,11 @@
+{
+  "name": "aircraft-manual",
+  "owner": { "name": "deepakatreja" },
+  "plugins": [
+    {
+      "name": "aircraft-manual",
+      "source": "./",
+      "description": "Explain any topic in ~80% ASD-STE100 Simplified Technical English (aircraft-manual style)."
+    }
+  ]
+}

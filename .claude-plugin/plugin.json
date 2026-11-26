@@ -1,0 +1,5 @@
+{
+  "name": "aircraft-manual",
+  "version": "1.0.0",
+  "description": "Explain any topic in ~80% ASD-STE100 Simplified Technical English (aircraft-manual style). Use when the user says 'manual mode', 'aircraft manual', 'STE', or /aircraft-manual."
+}
