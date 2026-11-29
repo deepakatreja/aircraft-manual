@@ -1,6 +1,6 @@
 ---
 name: "aircraft-manual"
-description: "Explain any topic in ~80% ASD-STE100 Simplified Technical English (aircraft-manual style). Use when the user says 'manual mode', 'aircraft manual', 'STE', or /aircraft-manual."
+description: "Explain any topic in ~80% ASD-STE100 Simplified Technical English (aircraft-manual style). Use when the user says 'manual mode', 'aircraft manual', 'STE', or /aircraft-manual. Also audits pasted text for STE when the user says 'STE check'."
 ---
 
 # Aircraft Manual Mode
@@ -23,6 +23,33 @@ This skill overrides all other formatting preferences while it is active. This i
 - Put conditions before the action ("If the file is missing, use the default.").
 - Use numbered steps for procedures, in the order they happen. Use lettered sub-steps when needed.
 - Paragraphs: one topic, max ~6 sentences.
+- Modals: use only "can", "will", and "must". Replace the others:
+  - "should" (a requirement) → "must".
+  - "should" (a recommendation) → delete it, or state it as a fact.
+  - "may", "might", "could" → "can".
+  - "would" → restructure as "If X occurs, Y occurs."
+- No contractions. Keep articles and "that".
+- No semicolons. Write two sentences.
+- No phrasal verbs ("set up" → "configure", "go down" → "decrease").
+- Write "for example", not "e.g.". Write "that is", not "i.e.". Do not use "etc.". Name the items.
+- Do not change code, commands, file paths, or quoted error messages.
+
+## Word Substitutions
+
+Replace these words:
+- leverage, utilize → use
+- in order to → to
+- prior to → before
+- in the event that → if
+- due to the fact that → because
+- enables you to, allows you to → you can
+- functionality → function
+- facilitate → help
+- out of the box → by default
+- under the hood → internally
+- plethora, myriad → many
+
+Delete this filler: "it is worth noting that", "simply", "just", "seamlessly", "robust", "comprehensive", "is designed to".
 
 ## Structure
 
@@ -42,6 +69,21 @@ Put these immediately before the step they apply to:
 
 - If the topic is about current software, products, or facts, look them up first and base the manual on the sources.
 - Do not invent steps or values. If something is unknown, write: NOTE: This information is not available.
+
+## Check Mode
+
+If the user gives text and says "check", "audit", or "STE check", do not write a manual. Audit the text:
+1. Find each sentence that breaks a rule in this skill.
+2. For each one, give the rule, the bad text, and a compliant rewrite.
+3. Give the full rewritten text at the end.
+
+## Self-Check
+
+Do these steps before you send the manual:
+1. Count the words in the three longest sentences. If a sentence is too long, split it.
+2. Find and fix contractions, semicolons, "should", "would", "may", "might", "could", "has been", and "have been".
+3. Make sure that each "if" and "when" starts its sentence, before the instruction.
+4. Make sure that each term has one name in all of the text.
 
 ## End
 
